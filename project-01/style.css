@@ -33,11 +33,16 @@ main {
 
 h1 {
     margin: 0 auto;
+    font-size: var(--font-size-large);
 }
 
 h2 {
     font-size: var(--font-size-heading);
-    margin: 20 rem 0;
+    margin: 2rem 0;
+}
+
+h3 {
+    font-size: var(--font-size-large);
 }
 
 head {
@@ -50,13 +55,15 @@ head {
 
 
 section {
-    
     font-family: "Times New Roman", serif;
     font-weight: normal;
     font-size: var(--font-size-base);
     line-height: 1em;
 
-    margin: 0 0;
+    margin-top: 0;
+    margin-bottom: 7rem;
+    margin-left: auto;
+    margin-right: auto;
     text-align: center;
 }
 
@@ -66,7 +73,10 @@ section {
     max-width: 768px;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
-    margin: 5rem auto;
+    margin-top: 1rem;
+    margin-bottom: 0rem;
+    margin-left: auto;
+    margin-right: auto;
 }
 @media (max-width: 768px) {
     .skill-grid {
@@ -84,7 +94,7 @@ section {
     background-color: var(--secondary-color);
     color: black;
     font-family: var(--font-main);
-    
+
     
     padding: var(--spacing-small) var(--spacing-small);
   
