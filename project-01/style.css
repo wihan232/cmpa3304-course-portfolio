@@ -1,25 +1,120 @@
-
-
-
-
-nav {
+header {
     display: flex;
-    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+    margin: 0 0;
+    padding: 0 0;
+    flex-direction: column;
+    margin: 0 auto;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+    line-height: 2;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 32px 0;
+    flex-direction: column;
+    margin: 0 auto;
+}
+
+footer {
+    margin: 0 auto;
+}
+
+main {
+    max-width: 1200px;
+    width: 90%;
+    padding: 16px;
+    margin: 0 auto;
+}
+
+
+
+head {
+    margin: 48px 0;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+section {
+    
+    font-family: "Times New Roman", serif;
+    font-weight: normal;
+    font-size: 20px;
+    line-height: 1em;
+    margin-top: 48px;
+    margin-bottom: 48px;
+    text-align: center;
+}
+
+
+.skill-grid {
+    margin: 48px 0;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill-card{
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    background-color: #fafafa;
+    padding: 16px;
+
+    flex-basis: 300px;
+    flex: 1 1 100px;
+}
+
+
+
+
+
+
+
+
+:root {
+  /* Color Palette */
+  --primary-color: #6790b9;
+  --primary-hover-color: #b4d3f9;
+  --text-color: #ffffff;
+  --background-color: #FFFFFF;
+  --accent-color: #CC0000;
+  
+  /* Typography */
+  --font-main: "Times New Roman", serif;
+  --font-size-base: 16px;
+  --font-size-large: 24px;
+  --font-size-heading: 48px;
+  
+  /* Spacing */
+  --spacing-small: 7px;
+  --spacing-medium: 12px;
+  --spacing-large: 32px;
+}
+
+.button {
+  background-color: var(--primary-color);
+  color: var(--background-color);
+  font-family: var(--font-main);
+  padding: var(--spacing-small) var(--spacing-small);
+  
+  transition: background-color 0.3s ease;
+
+}
+
+.button:hover {
+  background-color: var(--primary-hover-color);
 }
 
 a {
-
-    flex: 1;
-    background-color: #333333;
-    color: white;
-    border: 1px solid;
-    padding: 0.5rem;
-
-    transition: all 0.3s ease-out;
+    padding: var(--spacing-small);
+    font-size: var(--font-size-large);
+    text-decoration: none;
+    
 }
 
-a:hover,
-a:focus {
-    background-color: white;
-    color: #333333;
-}
