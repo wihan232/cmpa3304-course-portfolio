@@ -1,0 +1,77 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+body {
+    font-family: "DM Sans", sans-serif;
+}
+
+
+p {
+    color: #c4c4c4;
+
+}
+
+
+
+nav, .nav-bar, .home {
+    display: flex;
+    
+}
+
+nav {
+    position: sticky;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+}
+
+.nav-bar{
+    
+    list-style: none;
+    gap: 25px;
+    
+}
+
+.nav-bar a{
+    display: inline-block;
+    color: #111800;
+    background-color: transparent;
+    padding: 6px 10px;
+
+    border-radius: 6px;
+    text-decoration: none;
+    text-decoration-color: aliceblue;
+    
+    transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
+
+.nav-bar a:hover {
+    color: #2563EB;
+    transform: translateY(-8px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.home a {
+    display: inline-block;
+    color: #111800;
+    background-color: transparent;
+    padding: 3px 4px;
+
+    border-radius: 6px;
+    text-decoration: none;
+    text-decoration-color: aliceblue;
+    
+    transition: transform 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+}
+
+.home a:hover {
+    color: #2563EB;
+    transform: scale(1.1);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
