@@ -1,7 +1,5 @@
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
-
-
 body {
     font-family: "DM Sans", sans-serif;
 }
@@ -45,7 +43,7 @@ body {
     }
 }
 
-.intro-image {
+.intro-portrait {
     width: 100px;
     height: 100px;
     margin: 10px 10px;
@@ -53,12 +51,14 @@ body {
     transition: transform 0.6s ease-in-out, box-shadow 0.6s ease-in-out;
 }
 @media(max-width: 640px){
-    .intro-image{
+    .intro-portrait{
         display: none;
     }
 }
 
-.intro-image:hover {
+
+
+.intro-portrait:hover {
     transform: scale(1.1);
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
@@ -98,7 +98,6 @@ nav {
 }
 
 .nav-bar{
-    
     list-style: none;
     gap: 25px;
     font-size: 14px;
@@ -154,7 +153,52 @@ nav {
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
 
-* {
-    margin: 0;
-    padding: 0;
+
+.about-portrait {
+    width: 250px;
+    height: 250px;
+    margin: 10px 10px;
+    border-radius: 50%
 }
+
+.profile-container {
+    align-items: center;
+
+    display: flex;
+    margin: 60px auto;
+    max-width: 800px;
+    gap: 40px;
+}
+@media (max-width: 640px) {
+  .profile-container {
+    flex-direction: column; 
+    gap: 5px;
+    max-width: 80%;
+    margin-top: 90px;
+  }
+  .profile-container h1{
+    text-align: center;
+    font-size: 1.8rem;
+  }
+  .profile-container p{
+    text-align: center;
+    
+  }
+  .about-portrait{
+    width: 200px;
+    height: 200px;
+  }
+  
+
+}
+
+.skills-title{
+    margin-top: 250px;
+    text-align: center;
+}
+
+.skills-title h1{
+    font-size: 3rem;
+}
+
+
